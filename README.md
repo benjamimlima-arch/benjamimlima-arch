@@ -14,15 +14,19 @@ Atualmente, moro em Manaus e divido meu tempo entre a faculdade, as atividades d
   <img src="https://skillicons.dev/icons?i=java,c,cpp,python,git,github,vscode,arduino,linux&theme=dark" alt="Minhas Skills" />
 </div>
 
+### 🚀 Projetos em destaque
+- [**Servidor Web ESP32 (AP)**](https://github.com/benjamimlima-arch/servidorWEB_AP_ex06) + [**Cliente**](https://github.com/benjamimlima-arch/servidorWEB_cliente_ex06): rede de sensores com ESP32 trocando leituras via HTTP
+- [**Semáforo com modo noturno**](https://github.com/benjamimlima-arch/semaforo): máquina de estados com `millis()` e botão com debounce
+- [**Cadeado eletrônico**](https://github.com/benjamimlima-arch/Cadeado): senha num teclado matricial 4x4 lida por uma FSM
+- [**Timer1 com interrupção**](https://github.com/benjamimlima-arch/timer1_overflow): LED piscando com os registradores do ATmega328P
+
 ### 📊 Minhas Estatísticas
 
 <div align="center">
-  <!-- Cartão de Streak corrigido com as variáveis exatas (Verde Destino) -->
-  <img height="180em" src="https://github-readme-streak-stats.herokuapp.com/?user=benjamimlima-arch&hide_border=true&background=0D1117&ring=17B85D&fire=17B85D&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=17B85D&sideLabels=17B85D&dates=8B949E" alt="Estatísticas de Contribuição" />
+  <img height="180" src="https://github-readme-streak-stats.herokuapp.com/?user=benjamimlima-arch&hide_border=true&background=0D1117&ring=17B85D&fire=17B85D&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=17B85D&sideLabels=17B85D&dates=8B949E" alt="Estatísticas de Contribuição" />
   
-  <!-- Cartão de Linguagens (Verde Destino) -->
-  <img height="180em" src="https://github-readme-stats-one-theta-54.vercel.app/api/top-langs/?username=benjamimlima-arch&layout=compact&hide_border=true&bg_color=0D1117&title_color=17B85D&text_color=FFFFFF" alt="Linguagens Mais Usadas" />
+  <img height="180" src="https://github-readme-stats-one-theta-54.vercel.app/api/top-langs/?username=benjamimlima-arch&layout=compact&hide_border=true&bg_color=0D1117&title_color=17B85D&text_color=FFFFFF" alt="Linguagens Mais Usadas" />
 </div>
 
 ### 📫 Como me encontrar:
-- **Email:** benjamimisaacribeiro@gmail.com
+- **Email:** [benjamimisaacribeiro@gmail.com](mailto:benjamimisaacribeiro@gmail.com)
